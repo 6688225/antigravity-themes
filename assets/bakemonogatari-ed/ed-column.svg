@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="railGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.52"/>
+      <stop offset="35%" stop-color="#7DD3FC" stop-opacity="0.24"/>
+      <stop offset="70%" stop-color="#F9A8D4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FCD34D" stop-opacity="0.44"/>
+    </linearGradient>
+    <linearGradient id="colBackdrop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D0E1B" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#0D0E1B" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0D0E1B" stop-opacity="0.18"/>
+    </linearGradient>
+    <style>
+      @keyframes starTwinkle {
+        0%, 100% { opacity: 0.25; transform: scale(0.88); }
+        50% { opacity: 0.95; transform: scale(1.14); }
+      }
+      @keyframes starDrift {
+        0% { transform: translateY(24px); opacity: 0; }
+        25% { opacity: 0.7; }
+        80% { opacity: 0.45; }
+        100% { transform: translateY(-64px); opacity: 0; }
+      }
+      .tw-1 { animation: starTwinkle 5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .tw-2 { animation: starTwinkle 6.6s ease-in-out infinite 1.8s; transform-box: fill-box; transform-origin: center; }
+      .tw-3 { animation: starTwinkle 5.8s ease-in-out infinite 3.2s; transform-box: fill-box; transform-origin: center; }
+      .drift-1 { animation: starDrift 12s ease-in-out infinite; }
+      .drift-2 { animation: starDrift 15s ease-in-out infinite 5s; }
+      @media (prefers-reduced-motion: reduce) {
+        .tw-1, .tw-2, .tw-3, .drift-1, .drift-2 { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Very Light Midnight Veil: lets full ED artwork and characters shine cleanly behind text -->
+  <rect x="4" y="0" width="992" height="1000" fill="url(#colBackdrop)"/>
+
+  <!-- Whisper-Thin Constellation Edge Hairlines -->
+  <g fill="none">
+    <line x1="4" y1="0" x2="4" y2="1000" stroke="url(#railGrad)" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
+    <line x1="996" y1="0" x2="996" y2="1000" stroke="url(#railGrad)" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
+  </g>
+
+  <!-- Minimal Distortion-Free Corner Accents -->
+  <svg x="0" y="0" width="56" height="56" viewBox="0 0 56 56" preserveAspectRatio="xMinYMin meet">
+    <polygon points="10,10 22,16 8,24" fill="none" stroke="#F3EFF7" stroke-opacity="0.38" stroke-width="0.9" stroke-dasharray="2 2"/>
+    <circle cx="10" cy="10" r="1.6" fill="#F3EFF7" class="tw-1"/>
+    <circle cx="22" cy="16" r="1.3" fill="#7DD3FC" class="tw-2"/>
+    <circle cx="8" cy="24" r="1.4" fill="#FCD34D" class="tw-3"/>
+  </svg>
+  <svg x="944" y="0" width="56" height="56" viewBox="0 0 56 56" preserveAspectRatio="xMaxYMin meet">
+    <path d="M42 9 L43.2 13.2 L47 14.4 L43.2 15.6 L42 19.8 L40.8 15.6 L37 14.4 L40.8 13.2 Z" fill="#FCD34D" opacity="0.72" class="tw-2"/>
+  </svg>
+
+  <!-- Sparse Outer-Gutter Starlight Drift -->
+  <svg x="0" y="180" width="24" height="640" viewBox="0 0 24 640" preserveAspectRatio="xMinYMid meet">
+    <circle cx="10" cy="400" r="1.6" fill="#FCD34D" class="drift-1"/>
+    <circle cx="14" cy="220" r="1.2" fill="#C084FC" class="drift-2"/>
+  </svg>
+  <svg x="976" y="180" width="24" height="640" viewBox="0 0 24 640" preserveAspectRatio="xMaxYMid meet">
+    <circle cx="14" cy="300" r="1.5" fill="#F9A8D4" class="drift-2"/>
+    <circle cx="10" cy="480" r="1.7" fill="#7DD3FC" class="drift-1"/>
+  </svg>
+</svg>

@@ -1,0 +1,62 @@
+{
+  "id": "kimi-no-shiranai-dark",
+  "label": "化物语 ED · 君の知らない物語",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0D0E1B",
+    "foreground": "#F3EFF7",
+    "primary": "#C084FC",
+    "primaryForeground": "#0D0E1B",
+    "codeForeground": "#FCD34D",
+    "sidebar": "#121326",
+    "card": "#181930CC",
+    "homeGlow": "#C084FC60",
+    "border": "#C084FC42",
+    "cardBorder": "#A78BFA58",
+    "link": "#7DD3FC",
+    "success": "#6EE7B7",
+    "warning": "#FCD34D",
+    "error": "#FB7185",
+    "sidebarStrong": "#0E0F20",
+    "cardStrong": "#20213D",
+    "borderStrong": "#C084FC78",
+    "cardBorderStrong": "#C084FC92"
+  },
+  "syntax": {
+    "comment": "#8E88AD",
+    "punctuation": "#B5AFCE",
+    "property": "#E9D5FF",
+    "deleted": "#FB7185",
+    "inserted": "#6EE7B7",
+    "tag": "#C084FC",
+    "constant": "#FCD34D",
+    "number": "#F9A8D4",
+    "string": "#6EE7B7",
+    "attrName": "#FDE68A",
+    "builtin": "#A78BFA",
+    "operator": "#F5D0FE",
+    "variable": "#F3EFF7",
+    "attrValue": "#6EE7B7",
+    "keyword": "#C084FC",
+    "function": "#7DD3FC",
+    "className": "#FDE047",
+    "regex": "#F9A8D4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/bakemonogatari-ed/ed-home.jpg",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chat": {
+      "src": "assets/bakemonogatari-ed/ed-chat-starry.jpg",
+      "rendering": "auto",
+      "opacity": 0.8
+    },
+    "chatColumn": {
+      "src": "assets/bakemonogatari-ed/ed-column.svg",
+      "rendering": "auto",
+      "opacity": 0.85
+    }
+  }
+}
