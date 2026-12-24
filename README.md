@@ -4,10 +4,10 @@
 
 ## 已收录主题（共 2 套）
 
-1. **`排球少年 · 乌野原画（网上高清）`**（Dark，`themes/haikyuu-karasuno.json`）
+1. **`排球少年`**（Dark，`themes/haikyuu-karasuno.json`）
    - 首页壁纸：`assets/hinata-karasuno/home-4k-karasuno.png`（3840×2160 乌野 10 人线稿群像）
    - 聊天壁纸：`assets/hinata-karasuno/chat-web-attack.png`（1920×1080 乌野冲网原画）
-2. **`化物语 ED · 君の知らない物語`**（Dark，`themes/kimi-no-shiranai-dark.json`）
+2. **`君の知らない物語`**（Dark，`themes/kimi-no-shiranai-dark.json`）
    - 首页壁纸：`assets/bakemonogatari-ed/ed-home.jpg`（夏日大三角星空 ED 风格）
    - 聊天壁纸：`assets/bakemonogatari-ed/ed-chat-starry.jpg` + 动态星轨边栏 `assets/bakemonogatari-ed/ed-column.svg`
 
