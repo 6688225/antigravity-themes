@@ -1,0 +1,57 @@
+{
+  "id": "haikyuu-karasuno",
+  "label": "排球少年 · 乌野原画（网上高清）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0E1017",
+    "foreground": "#F5F4F7",
+    "primary": "#FF7A2F",
+    "primaryForeground": "#0E1017",
+    "codeForeground": "#FFB067",
+    "sidebar": "#151318",
+    "card": "#1B1921",
+    "homeGlow": "#FF7A2F52",
+    "border": "#FF7A2F3D",
+    "cardBorder": "#FF7A2F50",
+    "link": "#FF9650",
+    "success": "#4ADE80",
+    "warning": "#FBBF24",
+    "error": "#FB7185",
+    "sidebarStrong": "#100E13",
+    "cardStrong": "#22202A",
+    "borderStrong": "#FF7A2F68",
+    "cardBorderStrong": "#FF7A2F7E"
+  },
+  "syntax": {
+    "comment": "#888B9E",
+    "punctuation": "#B0B4C7",
+    "property": "#FF9E57",
+    "deleted": "#FB7185",
+    "inserted": "#4ADE80",
+    "tag": "#FF7A2F",
+    "constant": "#FDE047",
+    "number": "#FBBF24",
+    "string": "#86EFAC",
+    "attrName": "#FDBA74",
+    "builtin": "#60A5FA",
+    "operator": "#CBD5E1",
+    "variable": "#F5F4F7",
+    "attrValue": "#86EFAC",
+    "keyword": "#FF853D",
+    "function": "#7DD3FC",
+    "className": "#FDE047",
+    "regex": "#FDBA74"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hinata-karasuno/home-4k-karasuno.png",
+      "rendering": "auto",
+      "opacity": 0.85
+    },
+    "chat": {
+      "src": "assets/hinata-karasuno/chat-web-attack.png",
+      "rendering": "auto",
+      "opacity": 0.34
+    }
+  }
+}

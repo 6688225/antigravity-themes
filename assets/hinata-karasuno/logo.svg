@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgBadge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E2430"/>
+      <stop offset="100%" stop-color="#0B0E14"/>
+    </linearGradient>
+    <linearGradient id="hinataOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFA24C"/>
+      <stop offset="55%" stop-color="#FF7A1A"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+  </defs>
+  <!-- Circular Karasuno Crest with ~10% outer margin -->
+  <circle cx="64" cy="64" r="52" fill="url(#bgBadge)" stroke="url(#hinataOrange)" stroke-width="4.5"/>
+  <!-- Stylized Crow Wing Arcs -->
+  <path d="M24 72 C32 46, 52 34, 64 34 C50 42, 42 54, 40 70 Z" fill="#FF7A1A" opacity="0.9"/>
+  <path d="M104 72 C96 46, 76 34, 64 34 C78 42, 86 54, 88 70 Z" fill="#FF7A1A" opacity="0.9"/>
+  <!-- Stylized Volleyball Circle -->
+  <circle cx="64" cy="54" r="18" fill="url(#hinataOrange)" stroke="#0E1117" stroke-width="2.5"/>
+  <path d="M48 48 C56 44, 72 46, 80 56" fill="none" stroke="#0E1117" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M49 60 C58 55, 69 57, 78 64" fill="none" stroke="#0E1117" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M62 36 C60 48, 63 60, 68 71" fill="none" stroke="#0E1117" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Bold #10 Badge -->
+  <rect x="40" y="77" width="48" height="22" rx="6" fill="#0E1117" stroke="#FF7A1A" stroke-width="2"/>
+  <text x="64" y="93" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="800" letter-spacing="1" fill="#F8FAFC">10</text>
+</svg>
